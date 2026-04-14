@@ -1,0 +1,33 @@
+# env / secrets
+frontend/.env.local
+directus-clean/.env
+directus-clean.env
+.env
+.env.*
+
+# dependencies / build cache
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/.cache/
+
+# runtime data
+data/
+logs/
+backups/
+
+# frontend media library
+frontend/public/real-media/
+
+# local backup / rebuild artifacts
+directus-clean.backup-*/
+directus-rebuild-plan*.env
+directus-rebuild-plan*.txt
+directus-rebuild-plan*.zip
+directus-rebuild-session-*.md
+
+# misc
+*.log
+.DS_Store
+Thumbs.db
